@@ -194,6 +194,11 @@ fig.legend(*cit_ax.get_legend_handles_labels(),
            columnspacing=1.6, handletextpad=0.5)
 fig.savefig('citations-h-index.pdf')
 
+# The same figure for the /resume page of luispedro.org. Text is drawn as
+# paths there, since a visitor's browser may not have the font.
+with plt.rc_context({'svg.fonttype': 'path'}):
+    fig.savefig('citations-h-index.svg')
+
 print(f'Citations: {cumulative_gscholar[-1]:,.0f} (Google Scholar); '
       f'{cumulative_wos[-1]:,.0f} (Web of Science)')
 print(f'h-index: {h_google.Google.iloc[-1]:.0f} (Google Scholar); '

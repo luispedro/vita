@@ -294,6 +294,56 @@ def write_figure(s, path='talks-by-year.pdf'):
     return path
 
 
+def write_web_figure(s, path='talks-by-year.svg'):
+    '''The same chart for the /resume page of luispedro.org.
+
+    Wider, to match citations-h-index, and with a legend, since the web page
+    has no summary table whose swatches could double as one. Text is drawn as
+    paths, since a visitor's browser may not have the font.
+    '''
+    from matplotlib import pyplot as plt
+    from matplotlib import style as mplstyle
+    mplstyle.use('default')
+    # Same look as citations.py, so the two charts sit well together.
+    plt.rcParams.update({
+        'svg.fonttype': 'path',
+        'xtick.labelsize': 7,
+        'ytick.labelsize': 7,
+        'axes.labelsize': 8,
+        'axes.edgecolor': '#888888',
+        'axes.linewidth': 0.6,
+        'xtick.color': '#666666',
+        'ytick.color': '#666666',
+        'xtick.major.size': 2.5,
+        'ytick.major.size': 2.5,
+        'xtick.major.width': 0.6,
+        'ytick.major.width': 0.6,
+        'grid.color': '#dddddd',
+        'grid.linewidth': 0.6,
+    })
+
+    years = list(range(min(s['per_year']), max(s['per_year']) + 1))
+    fig, ax = plt.subplots(figsize=(6.5, 2.2))
+    bottom = [0] * len(years)
+    for group, label, _ in GROUPS:
+        counts = [s['per_year_group'][group][y] for y in years]
+        ax.bar(years, counts, bottom=bottom, color='#' + COLORS[group],
+               label=label.replace('\\&\\', '&'), width=.75, zorder=3)
+        bottom = [b + c for b, c in zip(bottom, counts)]
+    ax.set_ylabel('Talks per year')
+    ax.set_xticks([y for y in years if y % 2 == 0])
+    ax.set_xlim(years[0] - .6, years[-1] + .6)
+    ax.grid(True, axis='y')
+    ax.set_axisbelow(True)
+    ax.spines['top'].set_visible(False)
+    ax.spines['right'].set_visible(False)
+    ax.legend(loc='upper left', frameon=False, fontsize=7,
+              handlelength=1.0, handleheight=1.0)
+    fig.tight_layout(pad=.35)
+    fig.savefig(path)
+    return path
+
+
 # ------------------------------------------------------------------- preview
 
 PREVIEW = r'''\documentclass[a4paper]{article}
@@ -357,7 +407,8 @@ def main(argv=None):
                    help='gutter between table and chart in --style figure '
                         '(any TeX length; default: 12pt)')
     p.add_argument('--figure', action='store_true',
-                   help='also write talks-by-year.pdf (implied by --style figure)')
+                   help='also write talks-by-year.pdf, and talks-by-year.svg for the web '
+                        '(implied by --style figure)')
     p.add_argument('--preview', action='store_true',
                    help='build talks-preview.pdf comparing all styles')
     p.add_argument('--stats', action='store_true',
@@ -377,6 +428,7 @@ def main(argv=None):
 
     if args.figure or args.style == 'figure':
         print('wrote', write_figure(s))
+        print('wrote', write_web_figure(s))
 
     if args.preview:
         if not args.figure and args.style != 'figure':
