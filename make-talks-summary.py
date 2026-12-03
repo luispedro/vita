@@ -290,7 +290,7 @@ def write_figure(s, path='talks-by-year.pdf'):
     ax.spines['top'].set_visible(False)
     ax.spines['right'].set_visible(False)
     fig.tight_layout(pad=.2)
-    fig.savefig(path)
+    fig.savefig(path, metadata={'CreationDate': None})
     return path
 
 
@@ -307,6 +307,7 @@ def write_web_figure(s, path='talks-by-year.svg'):
     # Same look as citations.py, so the two charts sit well together.
     plt.rcParams.update({
         'svg.fonttype': 'path',
+        'svg.hashsalt': 'vita',  # stable element ids, so reruns are identical
         'xtick.labelsize': 7,
         'ytick.labelsize': 7,
         'axes.labelsize': 8,
@@ -340,7 +341,7 @@ def write_web_figure(s, path='talks-by-year.svg'):
     ax.legend(loc='upper left', frameon=False, fontsize=7,
               handlelength=1.0, handleheight=1.0)
     fig.tight_layout(pad=.35)
-    fig.savefig(path)
+    fig.savefig(path, metadata={'Date': None})
     return path
 
 
