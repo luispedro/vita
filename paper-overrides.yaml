@@ -1,0 +1,403 @@
+# Per-DOI corrections for add-paper-stub.py, for papers where Crossref's
+# metadata is wrong or cannot be used as is. Keys are DOIs as written in
+# vita.tex. Fields (all optional):
+#   authors: the byline, as a list (replaces Crossref's author list)
+#   names:   {Crossref form: replacement} for individual author names
+#   title, journal, year, volume, issue, pages: replace Crossref's value
+#   lookup:  fetch metadata (and use the DOI) from this DOI instead
+# Co-first/co-senior markers are not given here: they are carried over from
+# the existing entry in vita.tex.
+#
+# Papers with a consortium need their byline here: Crossref gives byline and
+# consortium members as one flat list, with nothing marking membership.
+
+# Crossref appends the names of the Tara Oceans coordinators after the byline. Byline as in the CV.
+10.1126/science.1261359:
+  authors:
+  - Shinichi Sunagawa
+  - Luis Pedro Coelho
+  - Samuel Chaffron
+  - Jens Roat Kultima
+  - Karine Labadie
+  - Guillem Salazar
+  - Bardya Djahanschiri
+  - Georg Zeller
+  - Daniel R. Mende
+  - Adriana Alberti
+  - Francisco M. Cornejo-Castillo
+  - Paul I. Costea
+  - Corinne Cruaud
+  - Francesco d'Ovidio
+  - Stefan Engelen
+  - Isabel Ferrera
+  - Josep M. Gasol
+  - Lionel Guidi
+  - Falk Hildebrand
+  - Florian Kokoszka
+  - Cyrille Lepoivre
+  - Gipsi Lima-Mendez
+  - Julie Poulain
+  - Bonnie T. Poulos
+  - Marta Royo-Llonch
+  - Hugo Sarmento
+  - Sara Vieira-Silva
+  - Céline Dimier
+  - Marc Picheral
+  - Sarah Searson
+  - Stefanie Kandels-Lewis
+  - Tara Oceans coordinators
+  - Chris Bowler
+  - Colomban de Vargas
+  - Gabriel Gorsky
+  - Nigel Grimsley
+  - Pascal Hingamp
+  - Daniele Iudicone
+  - Olivier Jaillon
+  - Fabrice Not
+  - Hiroyuki Ogata
+  - Stephane Pesant
+  - Sabrina Speich
+  - Lars Stemmann
+  - Matthew B. Sullivan
+  - Jean Weissenbach
+  - Patrick Wincker
+  - Eric Karsenti
+  - Jeroen Raes
+  - Silvia G. Acinas
+  - Peer Bork
+
+# Crossref (Elsevier) puts the Tara Oceans coordinators in place of the consortium entry. Byline as in the CV.
+10.1016/j.cell.2019.10.008:
+  authors:
+  - Federico M. Ibarbalz
+  - Nicolas Henry
+  - Manoela C. Brandão
+  - Séverine Martini
+  - Greta Busseni
+  - Hannah Byrne
+  - Luis Pedro Coelho
+  - Hisashi Endo
+  - Josep M. Gasol
+  - Ann C. Gregory
+  - Frédéric Mahé
+  - Janaina Rigonato
+  - Marta Royo-Llonch
+  - Guillem Salazar
+  - Isabel Sanz-Sáez
+  - Eleonora Scalco
+  - Dodji Soviadan
+  - Ahmed A. Zayed
+  - Adriana Zingone
+  - Karine Labadie
+  - Joannie Ferland
+  - Claudie Marec
+  - Stefanie Kandels
+  - Marc Picheral
+  - Céline Dimier
+  - Julie Poulain
+  - Sergey Pisarev
+  - Margaux Carmichael
+  - Stéphane Pesant
+  - Tara Oceans Coordinators
+  - Marcel Babin
+  - Emmanuel Boss
+  - Daniele Iudicone
+  - Olivier Jaillon
+  - Silvia G. Acinas
+  - Hiroyuki Ogata
+  - Eric Pelletier
+  - Lars Stemmann
+  - Matthew B. Sullivan
+  - Shinichi Sunagawa
+  - Laurent Bopp
+  - Colomban de Vargas
+  - Lee Karp-Boss
+  - Patrick Wincker
+  - Fabien Lombard
+  - Chris Bowler
+  - Lucie Zinger
+
+# Crossref (Elsevier) puts the Tara Oceans coordinators in place of the consortium entry. Byline as in the CV.
+10.1016/j.cell.2019.10.014:
+  authors:
+  - Guillem Salazar
+  - Lucas Paoli
+  - Adriana Alberti
+  - Jaime Huerta-Cepas
+  - Hans-Joachim Ruscheweyh
+  - Miguelangel Cuenca
+  - Christopher M. Field
+  - Luis Pedro Coelho
+  - Corinne Cruaud
+  - Stefan Engelen
+  - Ann C. Gregory
+  - Karine Labadie
+  - Claudie Marec
+  - Eric Pelletier
+  - Marta Royo-Llonch
+  - Simon Roux
+  - Pablo Sánchez
+  - Hideya Uehara
+  - Ahmed A. Zayed
+  - Georg Zeller
+  - Margaux Carmichael
+  - Céline Dimier
+  - Joannie Ferland
+  - Stefanie Kandels
+  - Marc Picheral
+  - Sergey Pisarev
+  - Julie Poulain
+  - Tara Oceans Coordinators
+  - Silvia G. Acinas
+  - Marcel Babin
+  - Peer Bork
+  - Chris Bowler
+  - Colomban de Vargas
+  - Lionel Guidi
+  - Pascal Hingamp
+  - Daniele Iudicone
+  - Lee Karp-Boss
+  - Eric Karsenti
+  - Hiroyuki Ogata
+  - Stephane Pesant
+  - Sabrina Speich
+  - Matthew B. Sullivan
+  - Patrick Wincker
+  - Shinichi Sunagawa
+
+# Crossref lists the MetaCardis members after the consortium entry. Byline as on nature.com (same as the CV).
+10.1038/s41586-020-2269-x:
+  authors:
+  - Sara Vieira-Silva
+  - Gwen Falony
+  - Eugeni Belda
+  - Trine Nielsen
+  - Judith Aron-Wisnewsky
+  - Rima Chakaroun
+  - Sofia K. Forslund
+  - Karen Assmann
+  - Mireia Valles-Colomer
+  - Thi Thuy Duyen Nguyen
+  - Sebastian Proost
+  - Edi Prifti
+  - Valentina Tremaroli
+  - Nicolas Pons
+  - Emmanuelle Le Chatelier
+  - Fabrizio Andreelli
+  - Jean-Phillippe Bastard
+  - Luis Pedro Coelho
+  - Nathalie Galleron
+  - Tue H. Hansen
+  - Jean-Sébastien Hulot
+  - Christian Lewinter
+  - Helle K. Pedersen
+  - Benoit Quinquis
+  - Christine Rouault
+  - Hugo Roume
+  - Joe-Elie Salem
+  - Nadja B. Søndertoft
+  - Sothea Touch
+  - MetaCardis Consortium
+  - Marc-Emmanuel Dumas
+  - Stanislav Dusko Ehrlich
+  - Pilar Galan
+  - Jens P. Gøtze
+  - Torben Hansen
+  - Jens J. Holst
+  - Lars Køber
+  - Ivica Letunic
+  - Jens Nielsen
+  - Jean-Michel Oppert
+  - Michael Stumvoll
+  - Henrik Vestergaard
+  - Jean-Daniel Zucker
+  - Peer Bork
+  - Oluf Pedersen
+  - Fredrik Bäckhed
+  - Karine Clément
+  - Jeroen Raes
+
+# Crossref lists the MetaCardis members after the consortium entry. Byline as on nature.com (same as the CV).
+10.1038/s41586-021-04177-9:
+  authors:
+  - Sofia K. Forslund
+  - Rima Chakaroun
+  - Maria Zimmermann-Kogadeeva
+  - Lajos Markó
+  - Judith Aron-Wisnewsky
+  - Trine Nielsen
+  - Lucas Moitinho-Silva
+  - Thomas S. B. Schmidt
+  - Gwen Falony
+  - Sara Vieira-Silva
+  - Solia Adriouch
+  - Renato J. Alves
+  - Karen Assmann
+  - Jean-Philippe Bastard
+  - Till Birkner
+  - Robert Caesar
+  - Julien Chilloux
+  - Luis Pedro Coelho
+  - Leopold Fezeu
+  - Nathalie Galleron
+  - Gerard Helft
+  - Richard Isnard
+  - Boyang Ji
+  - Michael Kuhn
+  - Emmanuelle Le Chatelier
+  - Antonis Myridakis
+  - Lisa Olsson
+  - Nicolas Pons
+  - Edi Prifti
+  - Benoit Quinquis
+  - Hugo Roume
+  - Joe-Elie Salem
+  - Nataliya Sokolovska
+  - Valentina Tremaroli
+  - Mireia Valles-Colomer
+  - Christian Lewinter
+  - Nadja B Søndertoft
+  - Helle Krogh Pedersen
+  - Tue H Hansen
+  - The MetaCardis Consortium
+  - Jens Peter Gøtze
+  - Lars Køber
+  - Henrik Vestergaard
+  - Torben Hansen
+  - Jean-Daniel Zucker
+  - Serge Hercberg
+  - Jean-Michel Oppert
+  - Ivica Letunic
+  - Jens Nielsen
+  - Fredrik Bäckhed
+  - S. Dusko Ehrlich
+  - Marc-Emmanuel Dumas
+  - Jeroen Raes
+  - Oluf Pedersen
+  - Karine Clément
+  - Michael Stumvoll
+  - Peer Bork
+
+# Crossref lists the MetaCardis members after the consortium entry. Byline as on nature.com.
+10.1038/s41467-026-69405-0:
+  authors:
+  - Kanta Chechi
+  - Rima Chakaroun
+  - Antonis Myridakis
+  - Sofia K. Forslund-Startceva
+  - Sebastien Fromentin
+  - Trine Nielsen
+  - Judith Aron-Wisneswky
+  - Eugeni Belda
+  - Edi Prifti
+  - Pierre Bel Lassen
+  - Gwen Falony
+  - Sara Vieira-Silva
+  - Julien Chilloux
+  - Kazuhiro Sonomura
+  - Lesley Hoyles
+  - Laura Martinez-Gili
+  - Francesco Pallotti
+  - Petros Andrikopoulos
+  - Francesc Puig-Castellví
+  - Romina Pacheco Tapia
+  - Inés Castro-Dionicio
+  - Hugo Roume
+  - Nicolas Pons
+  - Emmanuelle Le Chatelier
+  - Benoit Quinquis
+  - Nathalie Galleron
+  - Magali Berland
+  - Michael T. Olanipekun
+  - Manyi Jia
+  - Angelos Manolias
+  - Bridget Holmes
+  - Solia Adriouch
+  - Matthias Blüher
+  - Luis Pedro Coelho
+  - Kévin Da Silva
+  - Pilar Galan
+  - Boyang Ji
+  - Ana Luisa Neves
+  - Christine Rouault
+  - Joe-Elie Salem
+  - Valentina Tremaroli
+  - Tue H. Hansen
+  - Nadja B. Søndertoft
+  - Christian Lewinter
+  - Helle K. Pedersen
+  - The MetaCardis Consortium
+  - Peter D. Mark
+  - Jens P. Goetze
+  - Lars Køber
+  - Henrik Vestergaard
+  - Torben Hansen
+  - Jean-Daniel Zucker
+  - Taka-Aki Sato
+  - Serge Hercberg
+  - Fredrik Bäckhed
+  - Ivica Letunic
+  - Jean-Michel Oppert
+  - Jens Nielsen
+  - Jeroen Raes
+  - Ioanna Tzoulaki
+  - Abbas Dehghan
+  - Verena Zuber
+  - Emmanuelle Bouzigon
+  - Mark Lathrop
+  - Parminder Raina
+  - Philippe Froguel
+  - Fumihiko Matsuda
+  - Florence Demenais
+  - Dominique Gauguier
+  - Michael Stumvoll
+  - Peer Bork
+  - Oluf Pedersen
+  - S. Dusko Ehrlich
+  - Karine Clément
+  - Marc-Emmanuel Dumas
+
+# This DOI is the abstract (a component), not the article.
+10.7554/eLife.26066.001:
+  lookup: 10.7554/eLife.26066
+
+# Crossref has no authors for this paper.
+10.5334/jors.ac:
+  authors:
+  - Luis Pedro Coelho
+
+# Crossref has no publication date for this chapter.
+10.1007/978-3-540-70600-7_18:
+  year: 2008
+
+# Crossref drops the colon from the title.
+10.1007/11880561_27:
+  title: 'Dotted Suffix Trees: A Structure for Approximate Text Indexing'
+
+# Crossref drops the umlaut.
+# Crossref drops the umlaut.
+10.1371/journal.pone.0182392:
+  names:
+    Robin Munch: Robin Münch
+
+# Crossref drops the umlaut.
+10.1109/ICIP.2007.4378990:
+  names:
+    Markus Puschel: Markus Püschel
+
+# Crossref gives the journal's current name (it became SLAS Discovery in 2017).
+10.1177/1087057110370894:
+  journal: Journal of Biomolecular Screening
+
+# Crossref has no volume, issue or pages for this paper.
+10.1093/nar/gkz1002:
+  volume: 48
+  issue: D1
+  pages: D621-D625
+
+# Crossref drops the umlaut, and gives the internal article number
+# (MSB177589), not the one cited.
+10.15252/msb.20177589:
+  names:
+    Robin Munch: Robin Münch
+  pages: 960

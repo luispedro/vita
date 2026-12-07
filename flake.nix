@@ -18,6 +18,7 @@
           ps.pandas
           ps.seaborn
           ps.pyyaml
+          ps.requests
         ]);
 
       texFor = system:
