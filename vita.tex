@@ -8,6 +8,9 @@
 \definecolor{lightg}{HTML}{999999}
 \definecolor{medg}{HTML}{666666}
 \definecolor{darkg}{HTML}{333333}
+% Links: the pink of ColorBrewer's Dark2, the palette of the figures; no
+% figure uses it for data.
+\definecolor{linkc}{HTML}{E7298A}
 
 %FONTS
 \usepackage{fontspec}
@@ -81,6 +84,8 @@
     pdfsubject={Curriculum Vitae},
     pdfkeywords={curriculum vitae, bioinformatics, computational biology, microbiome, research software},
     pdfcreator={XeLaTeX},
+    urlcolor=linkc,
+    linkcolor=linkc,
 }
 
 % Running header: name on the left, page number on the right, so a printed copy
