@@ -1,0 +1,98 @@
+# Software and data resources for the "Scientific software & resources" table
+# (after Books). make-software-table.py turns this into software-table.tex.
+#
+#   kind      software | resource (resources get no download count)
+#   role      creator: wrote the original software
+#             lead:    first author of the paper describing it
+#             senior:  last or corresponding author
+#   dois      paper(s) describing it; their citation counts are summed
+#             (empty for software without a paper)
+#   conda     channel/package on anaconda.org, for the download count
+#   pypi      package on PyPI, if any; its downloads are added to conda's
+#             (NGLess is not on PyPI; NGLessPy is only a wrapper, so not counted)
+#
+# Citation and download counts are not kept here: they are fetched by
+# `make-software-table.py --refresh` into software-counts.csv.
+
+- name: NGLess
+  kind: software
+  url: https://ngless.embl.de
+  purpose: Domain-specific language for metagenomics
+  role: creator
+  dois: [10.1186/s40168-019-0684-8]
+  conda: bioconda/ngless
+
+- name: SemiBin
+  kind: software
+  url: https://github.com/BigDataBiology/SemiBin
+  purpose: Deep-learning binning of metagenomes
+  role: senior
+  dois: [10.1038/s41467-022-29843-y, 10.1093/bioinformatics/btad209]
+  conda: bioconda/semibin
+  pypi: SemiBin
+
+- name: Macrel
+  kind: software
+  url: https://github.com/BigDataBiology/macrel
+  purpose: Antimicrobial peptide prediction in (meta)genomes
+  role: senior
+  dois: [10.7717/peerj.10555]
+  conda: bioconda/macrel
+  pypi: macrel
+
+- name: argNorm
+  kind: software
+  url: https://github.com/BigDataBiology/argNorm
+  purpose: Normalising antibiotic resistance gene annotations
+  role: senior
+  dois: [10.1093/bioinformatics/btaf173]
+  conda: bioconda/argnorm
+  pypi: argnorm
+
+- name: Jug
+  kind: software
+  url: https://github.com/luispedro/jug
+  purpose: Parallel, reproducible computation in Python
+  role: creator
+  dois: [10.5334/jors.161]
+  conda: conda-forge/jug
+  pypi: jug
+
+- name: Mahotas
+  kind: software
+  url: https://github.com/luispedro/mahotas
+  purpose: Bioimage analysis and computer vision for Python
+  role: creator
+  dois: [10.5334/jors.ac]
+  conda: conda-forge/mahotas
+  pypi: mahotas
+
+- name: imread
+  kind: software
+  url: https://github.com/luispedro/imread
+  purpose: Reading and writing scientific image formats in Python
+  role: creator
+  dois: []   # no paper: shown without a citation count
+  conda: conda-forge/imread
+  pypi: imread
+
+- name: GMGC
+  kind: resource
+  url: https://gmgc.embl.de
+  purpose: Global microbial gene catalogue
+  role: lead
+  dois: [10.1038/s41586-021-04233-4]
+
+- name: AMPSphere
+  kind: resource
+  url: https://ampsphere.big-data-biology.org
+  purpose: Global catalogue of antimicrobial peptides
+  role: senior
+  dois: [10.1016/j.cell.2024.05.013]
+
+- name: GMSC
+  kind: resource
+  url: https://gmsc.big-data-biology.org
+  purpose: Global catalogue of small proteins
+  role: senior
+  dois: [10.1038/s41467-024-51894-6]

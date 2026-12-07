@@ -1,0 +1,16 @@
+# Citation and download counts for software-table.tex.
+# citations, citations_as_of: Google Scholar, entered by hand (summed over the
+#   tool's papers). --refresh leaves these two columns alone.
+# conda_downloads, pypi_downloads, downloads_as_of: written by
+#   make-software-table.py --refresh.
+name,citations,citations_as_of,conda_downloads,pypi_downloads,downloads_as_of
+NGLess,117,2026-12-07,122197,,2026-12-07
+SemiBin,544,2026-12-07,55891,68950,2026-12-07
+Macrel,175,2026-12-07,51631,20346,2026-12-07
+argNorm,18,2026-12-07,4946,34709,2026-12-07
+Jug,43,2026-12-07,86185,538082,2026-12-07
+Mahotas,350,2026-12-07,1385603,3396773,2026-12-07
+imread,,,621548,435712,2026-12-07
+GMGC,268,2026-12-07,,,2026-12-07
+AMPSphere,574,2026-12-07,,,2026-12-07
+GMSC,52,2026-12-07,,,2026-12-07
