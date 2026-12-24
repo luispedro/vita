@@ -1,0 +1,30 @@
+[workspace]
+name = "vita"
+channels = ["conda-forge"]
+platforms = ["linux-64", "linux-aarch64", "osx-64", "osx-arm64"]
+
+[dependencies]
+# make-talks-summary.py needs >= 3.12
+python = ">=3.12"
+numpy = "*"
+matplotlib-base = "*"
+pandas = "*"
+seaborn-base = "*"
+pyyaml = "*"
+requests = "*"
+# XeTeX engine; downloads the LaTeX packages it needs on first use
+tectonic = "*"
+qpdf = "*"
+make = "*"
+
+[activation.env]
+FONTCONFIG_FILE = "$PIXI_PROJECT_ROOT/fonts/fonts.conf"
+MPLBACKEND = "Agg"
+
+[tasks]
+citations = "python citations.py"
+talks = "python make-talks-summary.py --style figure"
+software = "python make-software-table.py"
+paper = "python add-paper-stub.py"
+pdf = { cmd = "tectonic vita.tex", depends-on = ["citations"] }
+two-pages = { cmd = "make vita-2pages.pdf", depends-on = ["pdf"] }

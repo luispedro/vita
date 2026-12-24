@@ -1,2 +1,2 @@
 vita-2pages.pdf: vita.pdf
-	pdftk A=vita.pdf cat A1 A2 output vita-2pages.pdf
+	qpdf vita.pdf --pages . 1-2 -- vita-2pages.pdf
